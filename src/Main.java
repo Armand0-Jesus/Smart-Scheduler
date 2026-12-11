@@ -5,7 +5,7 @@ public class Main {
     public static void main(String[] args) {
         try (Scanner scanner = new Scanner(System.in)) {
             while (true) {
-                System.out.println("\n====SMART SCHEDULER====\n1. Datos base\n2. Caso sin solucion\n3. Pruebas\n0. Salir");
+                System.out.println("\n====SMART SCHEDULER====\n1. Correr con datos base y generar horarios\n2. Correr caso sin solucion\n3. Correr las pruebas\n0. Salir");
                 System.out.print("Opcion: ");
 
                 if (!scanner.hasNextLine()) {
