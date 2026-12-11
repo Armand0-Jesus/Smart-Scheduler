@@ -2,7 +2,7 @@
 
 Armando J. Rodríguez 
 
-Smart Sheduler es un programa  que genera horarios académicos válidos utilizando backtracking recursivo. El proyecto
+Smart Scheduler es un programa  que genera horarios académicos válidos utilizando backtracking recursivo. El proyecto
 permite practicar decisiones recursivas, comprobación de restricciones, retroceso, poda de ramas y análisis de complejidad.
 Todas las cuales son conceptos importantes para el curso de analisis de algoritmos. 
 
@@ -18,7 +18,7 @@ java -cp out Tests
 java -cp out Main
 ```
 
-El primer bloque compila el proyecto, el segudno bloque ejecuta las cinco pruebas y el ultimo bloque abre el menú principal del programa. Desde el menú, 
+El primer bloque compila el proyecto, el segundo bloque ejecuta las cinco pruebas y el ultimo bloque abre el menú principal del programa. Desde el menú, 
 escribe el número y presiona Enter.
 
 - **1** para ejecutar los datos base (hacer el backtracking y buscar los horarios posibles).
@@ -47,7 +47,7 @@ COMP3010,010,LW,08:00,09:15
 Días: L (lunes), M (martes), W (miércoles), J (jueves), V (viernes).
 Las horas deben estar en formato de 24 horas HH:MM, con dos dígitos para horas y minutos. Se asume que los datos siguen las convenciones del proyecto (intervalos positivos dentro de un día, secciones distintas y campos sin comas internas). El lector agrupa las filas por código de curso sin perder el orden original y conserva los ceros iniciales de las secciones.
 
-El archivo `smart_scheduler_ejemplo.csv` es el CSV original proporcionado. El archivo `smart_scheduler_sin_solucion.csv` se creó basado en el ejemplo provisto. Los otros tres CSV corresponden a los casos bordes que pueden ocurrir dada las especificaiones del programa.
+El archivo `smart_scheduler_ejemplo.csv` es el CSV original proporcionado. El archivo `smart_scheduler_sin_solucion.csv` se creó basado en el ejemplo provisto. Los otros tres CSV corresponden a los casos bordes que pueden ocurrir dada las especificaciones del programa.
 
 ## Funcionamiento
 
@@ -62,7 +62,7 @@ Dos secciones tienen conflicto cuando comparten al menos un día y se cumple `in
 
 ## Muestra de salida
 
-Ejemplo de una de las ejecucciones con los datos base:
+Ejemplo de una de las ejecuciones con los datos base:
 
 ```text
 Datos: 5 cursos, 15 secciones
