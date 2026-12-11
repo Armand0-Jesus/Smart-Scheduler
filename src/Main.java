@@ -46,6 +46,7 @@ public class Main {
             System.out.println("No existe un horario valido.");
         }
 
+        // El total ya incluye todos los horarios válidos. Aquí se muestran hasta cinco
         int number = 1;
 
         for (List<Section> schedule : scheduler.getResults()) {

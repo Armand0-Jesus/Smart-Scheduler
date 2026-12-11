@@ -27,11 +27,14 @@ public class Scheduler {
         return true;
     }
 
+    // El índice indica el próximo curso. El horario parcial tiene una sección por cada curso anterior
     private void backtrack(int index) {
         if (index == courses.size()) {
+            // El horario está completo y se cuenta aunque ya se hayan guardado cinco
             solutions++;
 
             if (results.size() < 5) {
+                // Guarda una copia porque el horario parcial cambia al retroceder
                 results.add(new ArrayList<>(schedule));
             }
 
@@ -39,8 +42,10 @@ public class Scheduler {
         }
 
         for (Section section : courses.get(index)) {
+            // Cada sección candidata cuenta como intento, aunque luego se descarte
             attempts++;
             
+            // Si hay conflicto, se poda la rama antes de explorar el siguiente curso
             if (!promising(section)) {
                 prunes++;
                 continue;
@@ -48,6 +53,7 @@ public class Scheduler {
 
             schedule.add(section);
             backtrack(index + 1);
+            // Deshace la última elección para probar otra sección del mismo curso
             schedule.remove(schedule.size() - 1); 
         }
     }

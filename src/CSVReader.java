@@ -4,6 +4,7 @@ import java.util.*;
 
 public class CSVReader {
     public static Map<String, List<Section>> read(String file) throws IOException {
+        // Agrupa las secciones por curso y conserva el orden de aparición de los cursos en el CSV
         Map<String, List<Section>> courses = new LinkedHashMap<>();
 
         try (BufferedReader reader = Files.newBufferedReader(Path.of(file))) {
@@ -15,6 +16,7 @@ public class CSVReader {
                     continue;
                 }
 
+                // Conserva los campos vacíos al final para verificar el número de columnas
                 String[] fields = line.split(",", -1);
 
                 if (fields.length != 5) {
