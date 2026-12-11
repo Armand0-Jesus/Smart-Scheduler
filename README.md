@@ -1,7 +1,5 @@
 # Smart Scheduler
 
-Armando J. Rodríguez 
-
 Smart Scheduler es un programa  que genera horarios académicos válidos utilizando backtracking recursivo. El proyecto
 permite practicar decisiones recursivas, comprobación de restricciones, retroceso, poda de ramas y análisis de complejidad.
 Todas las cuales son conceptos importantes para el curso de analisis de algoritmos. 
